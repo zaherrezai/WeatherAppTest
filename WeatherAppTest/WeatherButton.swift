@@ -13,8 +13,12 @@ struct WeatherButton:View {
         Text(title)
             .font(.system(size: 20))
             .foregroundColor(textColor)
-            .frame(width: 280, height: 50)
+            .frame(width: 280, height: 50)                                          
             .background(backgroundColor)
             .cornerRadius(10)
     }
+}
+
+#Preview {
+    WeatherButton(title: "test", textColor: .white, backgroundColor: .blue)
 }
